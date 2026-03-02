@@ -402,3 +402,16 @@ Script(
   FunctionDeclaration(function,VariableDefinition,ParamList,Block(
     IfStatement(if,ParenthesizedExpression(UnaryExpression(LogicOp,NewTarget(new,PropertyName))), Block(
       ThrowStatement(throw,NewExpression(new,VariableName,ArgList(String))))))))
+
+# Repeat statement
+
+repeat { a; }
+repeat(5) { a; }
+repeat(n) { a; }
+
+==>
+
+Script(
+  RepeatStatement(repeat,Block(ExpressionStatement(VariableName))),
+  RepeatStatement(repeat,Number,Block(ExpressionStatement(VariableName))),
+  RepeatStatement(repeat,VariableName,Block(ExpressionStatement(VariableName))))
