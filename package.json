@@ -1,5 +1,5 @@
 {
-  "name": "@jiki/lezer-javascript",
+  "name": "@jiki.io/lezer-javascript",
   "version": "1.5.4",
   "description": "lezer-based JavaScript grammar (Jiki fork — adds `repeat` keyword)",
   "main": "dist/index.cjs",
