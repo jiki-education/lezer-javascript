@@ -406,12 +406,14 @@ Script(
 # Repeat statement
 
 repeat { a; }
+repeat() { a; }
 repeat(5) { a; }
 repeat(n) { a; }
 
 ==>
 
 Script(
+  RepeatStatement(repeat,Block(ExpressionStatement(VariableName))),
   RepeatStatement(repeat,Block(ExpressionStatement(VariableName))),
   RepeatStatement(repeat,Number,Block(ExpressionStatement(VariableName))),
   RepeatStatement(repeat,VariableName,Block(ExpressionStatement(VariableName))))

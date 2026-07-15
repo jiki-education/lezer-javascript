@@ -50,7 +50,7 @@ statement[@isGroup=Statement] {
   ImportDeclaration |
   ForStatement { kw<"for"> ckw<"await">? (ForSpec | ForInSpec | ForOfSpec) statement } |
   WhileStatement { kw<"while"> ParenthesizedExpression statement } |
-  RepeatStatement { kw<"repeat"> ("(" expression ")")? Block } |
+  RepeatStatement { kw<"repeat"> ("(" expression? ")")? Block } |
   WithStatement { kw<"with"> ParenthesizedExpression statement } |
   DoStatement { kw<"do"> statement kw<"while"> ParenthesizedExpression semi } |
   IfStatement { kw<"if"> ParenthesizedExpression statement (!else kw<"else"> statement)? } |
